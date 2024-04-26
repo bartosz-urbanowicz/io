@@ -4,7 +4,6 @@ from sklearn.neighbors import KNeighborsClassifier
 from sklearn.preprocessing import StandardScaler
 from sklearn.metrics import confusion_matrix
 from sklearn.naive_bayes import GaussianNB
-import matplotlib.pyplot as plt
 
 df = pd.read_csv("iris1.csv")
 (train_set, test_set) = train_test_split(df.values, train_size=0.7, random_state=288486)
